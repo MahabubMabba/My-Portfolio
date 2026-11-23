@@ -7,7 +7,7 @@ export default function Hero() {
       <div className="hero-copy" data-reveal>
         <p className="eyebrow">FULL STACK WEB DEVELOPER — BANGLADESH</p>
         <h1 id="hero-title">
-          <span>HEY, I&apos;M</span>
+          <span>HEY, I&apos;M </span>
           <span className="accent">MAHABUB</span>
         </h1>
         <p className="hero-support" data-reveal>
@@ -36,9 +36,21 @@ export default function Hero() {
         <div className="availability">
           <span className="availability-label">BASED IN</span>
           <span className="location">BANGLADESH</span>
-          <a className="pill-button" href="#contact">
-            LET&apos;S TALK <span aria-hidden="true">↗</span>
-          </a>
+          <div className="hero-actions">
+            <a
+              className="pill-button outline-button"
+              href="/Mahabub-Hasan-CV.pdf"
+              download="Mahabub-Hasan-CV.pdf"
+            >
+              <svg aria-hidden="true" viewBox="0 0 20 20">
+                <path d="M10 2v10m0 0 4-4m-4 4L6 8M3 15.5h14" />
+              </svg>
+              DOWNLOAD CV
+            </a>
+            <a className="pill-button" href="#contact">
+              LET&apos;S TALK <span aria-hidden="true">↗</span>
+            </a>
+          </div>
         </div>
       </aside>
     </section>

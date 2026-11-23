@@ -267,6 +267,53 @@ button:focus-visible {
     transform 160ms ease;
 }
 
+.pill-button.outline-button {
+  border: 1px solid rgb(197 255 0 / 45%);
+  background: rgb(197 255 0 / 4%);
+  color: var(--lime);
+  box-shadow: none;
+}
+
+.pill-button.outline-button:hover {
+  border-color: var(--lime);
+  background: rgb(197 255 0 / 10%);
+  box-shadow: 0 0 18px rgb(197 255 0 / 12%);
+}
+
+.pill-button svg,
+.site-nav a svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.6;
+}
+
+.header-cv-button {
+  justify-self: end;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  min-width: 0;
+}
+
+.mobile-nav-cv {
+  display: none !important;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
 .pill-button:hover {
   transform: translateY(-1px);
   background: #d7ff53;
@@ -640,6 +687,15 @@ button:focus-visible {
   color: #858882;
   font-size: 8px;
   letter-spacing: 0.08em;
+}
+
+.education-period {
+  display: block;
+  margin-top: 7px;
+  color: #aeb1ab;
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 9px;
+  letter-spacing: 0.04em;
 }
 
 .credentials-grid {
@@ -1646,6 +1702,58 @@ a.contact-row:focus-visible,
   letter-spacing: 0.09em;
 }
 
+.contact-icon {
+  display: inline-flex;
+  width: 34px;
+  height: 34px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgb(255 255 255 / 10%);
+  border-radius: 999px;
+  color: #aeb1ab;
+  transition:
+    border-color 160ms ease,
+    background-color 160ms ease,
+    color 160ms ease,
+    transform 160ms ease;
+}
+
+.contact-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #8d908a;
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 9px;
+  letter-spacing: 0.09em;
+}
+
+.contact-value,
+.contact-email-value {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  text-align: right;
+}
+
+.contact-icon svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.5;
+}
+
+a.contact-row:hover .contact-icon,
+a.contact-row:focus-visible .contact-icon {
+  border-color: rgb(197 255 0 / 45%);
+  background: rgb(197 255 0 / 7%);
+  color: var(--lime);
+  transform: translateY(-1px);
+}
+
+
 .contact-row .placeholder-value {
   color: #92958f;
   font-size: 9px;
@@ -2036,11 +2144,22 @@ html.motion-ready [data-reveal].portfolio-reveal.is-visible {
   }
 
   .header-button {
-    grid-column: 2;
     justify-self: end;
     min-height: 34px;
     padding: 0 12px;
     font-size: 8px;
+  }
+
+  .header-actions {
+    grid-column: 2;
+  }
+
+  .header-cv-button {
+    display: none;
+  }
+
+  .mobile-nav-cv {
+    display: inline-flex !important;
   }
 
   .hero {

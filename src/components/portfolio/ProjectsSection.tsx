@@ -13,11 +13,24 @@ import {
   projects,
   type Project,
   type ProjectCategory,
-} from "@/data/portfolio";
+  type ProjectCategoryOption,
+} from "@/data/projects";
 import SectionHeading from "./SectionHeading";
 import TechnologyIcon from "./TechnologyIcon";
 
-function ProjectCategoryIcon({ category }: { category: ProjectCategory }) {
+function ProjectCategoryIcon({
+  category,
+}: {
+  category: ProjectCategoryOption["id"];
+}) {
+  if (category === "all") {
+    return (
+      <svg aria-hidden="true" viewBox="0 0 20 20">
+        <rect x="2.5" y="3" width="15" height="14" rx="1.5" />
+        <path d="M2.5 7h15M6.5 10.5h7M6.5 13.5h7" />
+      </svg>
+    );
+  }
   if (category === "full-stack") {
     return (
       <svg aria-hidden="true" viewBox="0 0 20 20">
@@ -136,15 +149,6 @@ function ProjectCard({ project }: { project: Project }) {
               aria-label={`${project.title} live demo`}
             >
               LIVE DEMO <span aria-hidden="true">↗</span>
-            </a>
-          ) : null}
-          {project.detailsUrl ? (
-            <a
-              className="project-link-secondary"
-              href={project.detailsUrl}
-              aria-label={`${project.title} project details`}
-            >
-              DETAILS <span aria-hidden="true">↗</span>
             </a>
           ) : null}
         </div>
@@ -293,10 +297,17 @@ function ProjectCarousel({
 
 export default function ProjectsSection() {
   const [activeCategory, setActiveCategory] =
-    useState<ProjectCategory>("full-stack");
+    useState<ProjectCategory | "all">("all");
   const categoryTabs = useRef<Array<HTMLButtonElement | null>>([]);
-  const activeProjects = projects.filter(
-    (project) => project.category === activeCategory,
+  const activeProjects =
+    activeCategory === "all"
+      ? projects
+      : projects.filter((project) => project.category === activeCategory);
+
+  const availableCategories = projectCategories.filter(
+    (category) =>
+      category.id === "all" ||
+      projects.some((project) => project.category === category.id),
   );
 
   function handleCategoryKeyDown(
@@ -307,24 +318,24 @@ export default function ProjectsSection() {
 
     switch (event.key) {
       case "ArrowRight":
-        nextIndex = (index + 1) % projectCategories.length;
+        nextIndex = (index + 1) % availableCategories.length;
         break;
       case "ArrowLeft":
         nextIndex =
-          (index - 1 + projectCategories.length) % projectCategories.length;
+          (index - 1 + availableCategories.length) % availableCategories.length;
         break;
       case "Home":
         nextIndex = 0;
         break;
       case "End":
-        nextIndex = projectCategories.length - 1;
+        nextIndex = availableCategories.length - 1;
         break;
       default:
         return;
     }
 
     event.preventDefault();
-    const category = projectCategories[nextIndex];
+    const category = availableCategories[nextIndex];
     setActiveCategory(category.id);
     categoryTabs.current[nextIndex]?.focus();
   }
@@ -338,10 +349,7 @@ export default function ProjectsSection() {
         role="tablist"
         aria-label="Project categories"
       >
-        {projectCategories.map((category, index) => {
-          const count = projects.filter(
-            (project) => project.category === category.id,
-          ).length;
+        {availableCategories.map((category, index) => {
           const isActive = activeCategory === category.id;
 
           return (
@@ -362,9 +370,6 @@ export default function ProjectsSection() {
             >
               <ProjectCategoryIcon category={category.id} />
               <span className="project-category-label">{category.label}</span>
-              <span className="project-category-count">
-                {String(count).padStart(2, "0")}
-              </span>
             </button>
           );
         })}
@@ -379,11 +384,7 @@ export default function ProjectsSection() {
       >
         {activeProjects.length > 0 ? (
           <ProjectCarousel activeProjects={activeProjects} key={activeCategory} />
-        ) : (
-          <p aria-live="polite" className="projects-empty-state" key={activeCategory}>
-            No projects in this category yet.
-          </p>
-        )}
+        ) : null}
       </div>
     </section>
   );

@@ -1,6 +1,5 @@
 import AboutSection from "@/components/portfolio/AboutSection";
 import ContactSection from "@/components/portfolio/ContactSection";
-import ExperienceSection from "@/components/portfolio/ExperienceSection";
 import Hero from "@/components/portfolio/Hero";
 import ProjectsSection from "@/components/portfolio/ProjectsSection";
 import ScrollEffects from "@/components/portfolio/ScrollEffects";
@@ -17,7 +16,6 @@ export default function Home() {
         <Hero />
         <AboutSection />
         <SkillsSection />
-        <ExperienceSection />
         <ProjectsSection />
         <ContactSection />
       </div>

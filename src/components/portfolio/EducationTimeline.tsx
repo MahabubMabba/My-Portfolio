@@ -21,6 +21,9 @@ export default function EducationTimeline() {
               <span className="education-detail">
                 {record.detailLabel} / {record.detail}
               </span>
+              {record.period ? (
+                <span className="education-period">{record.period}</span>
+              ) : null}
             </article>
           </li>
         ))}

@@ -118,17 +118,19 @@ export default function TechnologyIcon({ id }: TechnologyIconProps) {
           opacity=".9"
         />
         <path d="M16 6v20l6-2 1.5-18H16Z" fill="#fff" opacity=".18" />
-        <text
-          fill="#fff"
-          fontFamily="Arial, sans-serif"
-          fontSize="13"
-          fontWeight="700"
-          textAnchor="middle"
-          x="16"
-          y="21"
-        >
-          {id === "html" ? "5" : "3"}
-        </text>
+        {id === "html" ? (
+          <path
+            d="M10.5 10.5h11l-1 11-4.5 1.5-4.5-1.5-.5-5h3l.2 2.2 1.8.6 1.8-.6.2-2.2h-7l-.5-5Z"
+            fill="#fff"
+            opacity=".95"
+          />
+        ) : (
+          <path
+            d="M10 10.5h12l-1 11-5 1.7-5-1.7-.5-5h3l.2 2.2 2.3.8 2.3-.8.3-3H11l-.3-3h8.8l.2-1.2h-10l.3-1Z"
+            fill="#fff"
+            opacity=".95"
+          />
+        )}
       </svg>
     );
   }
@@ -144,17 +146,17 @@ export default function TechnologyIcon({ id }: TechnologyIconProps) {
           x="3.5"
           y="3.5"
         />
-        <text
-          fill={id === "javascript" ? "#151515" : "#fff"}
-          fontFamily="Arial, sans-serif"
-          fontSize={id === "javascript" ? "12" : "10"}
-          fontWeight="700"
-          textAnchor="middle"
-          x="16"
-          y="22"
-        >
-          {id === "javascript" ? "JS" : "TS"}
-        </text>
+        {id === "javascript" ? (
+          <path
+            d="M13 9v11c0 3-1.2 4.5-3.7 4.5-1.5 0-2.7-.7-3.3-1.8l2.1-1.3c.3.5.7.8 1.2.8.7 0 1-.5 1-1.7V9h2.7Zm9.8 6.2c2.2.8 3.5 2.1 3.5 4.3 0 3-2.2 5-5.8 5-2.4 0-4.5-.9-5.7-2.6l2-1.7c.8 1.1 1.9 1.7 3.4 1.7 1.7 0 2.7-.7 2.7-1.9 0-1.1-.6-1.7-2.5-2.4l-.9-.3c-2.1-.8-3.3-2-3.3-4 0-2.5 1.9-4.5 5-4.5 2.1 0 3.7.7 4.8 2.1l-1.9 1.6c-.7-.8-1.5-1.2-2.8-1.2-1.3 0-2.1.7-2.1 1.7 0 1.1.7 1.6 2.5 2.2l1.1.4Z"
+            fill="#151515"
+          />
+        ) : (
+          <path
+            d="M7 11V8h18v3h-7.5v13h-3V11H7Zm15.5 10.1c1.1 1.1 2.5 1.6 4.2 1.6 2.2 0 3.6-1 3.6-2.7 0-1.5-.8-2.2-2.8-3l-1.2-.5c-2.2-.9-3.4-2.1-3.4-4.3 0-2.8 2.2-4.7 5.4-4.7 1.9 0 3.5.5 4.7 1.6l-1.7 2.1c-.8-.7-1.8-1.1-3-1.1-1.4 0-2.3.7-2.3 1.8 0 1.1.7 1.6 2.5 2.3l1.2.5c2.5 1 3.7 2.4 3.7 4.9 0 3.2-2.4 5.4-6.4 5.4-2.4 0-4.5-.8-5.9-2.2l1.4-1.7Z"
+            fill="#fff"
+          />
+        )}
       </svg>
     );
   }
@@ -178,17 +180,14 @@ export default function TechnologyIcon({ id }: TechnologyIconProps) {
           strokeLinejoin="round"
           strokeWidth="2"
         />
-        <text
-          fill={color}
-          fontFamily="Arial, sans-serif"
-          fontSize="7"
-          fontWeight="700"
-          textAnchor="middle"
-          x="16"
-          y="18.5"
-        >
-          node
-        </text>
+        <path
+          d="M10.5 19.5v-7l5.5-3 5.5 3v7l-5.5 3-5.5-3Zm5.5-7.5v7m-3.5-5.5 3.5 2 3.5-2"
+          fill="none"
+          stroke={color}
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth="1.5"
+        />
       </svg>
     );
   }
@@ -196,18 +195,14 @@ export default function TechnologyIcon({ id }: TechnologyIconProps) {
   if (id === "express") {
     return (
       <svg aria-hidden="true" className="technology-icon" viewBox="0 0 32 32">
-        <text
-          fill={color}
-          fontFamily="Arial, sans-serif"
-          fontSize="15"
-          fontWeight="700"
-          letterSpacing="-1"
-          textAnchor="middle"
-          x="16"
-          y="21"
-        >
-          ex
-        </text>
+        <path
+          d="M7 16h18M9 10.5h14M9 21.5h14M9 10.5 5.5 16 9 21.5m14-11 3.5 5.5-3.5 5.5"
+          fill="none"
+          stroke={color}
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth="1.7"
+        />
       </svg>
     );
   }
@@ -256,18 +251,8 @@ export default function TechnologyIcon({ id }: TechnologyIconProps) {
 
   return (
     <svg aria-hidden="true" className="technology-icon" viewBox="0 0 32 32">
-      <circle cx="16" cy="16" r="13" fill={color} />
-      <text
-        fill="#101010"
-        fontFamily="Arial, sans-serif"
-        fontSize="12"
-        fontWeight="700"
-        textAnchor="middle"
-        x="16"
-        y="20"
-      >
-        {id.slice(0, 2).toUpperCase()}
-      </text>
+      <circle cx="16" cy="16" r="12" fill="none" stroke={color} strokeWidth="2" />
+      <path d="m10 20 6-11 6 11M12 17h8" fill="none" stroke={color} strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.7" />
     </svg>
   );
 }

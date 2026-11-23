@@ -16,8 +16,12 @@ export default function AboutSection() {
           </h3>
           <p className="section-copy">
             I&apos;m Mahabub Hasan, a full stack developer based in Bangladesh.
-            I build functional, modern web experiences with clean code and
-            thoughtful design.
+            I build practical web applications with responsive interfaces and
+            clean, thoughtful code.
+            I&apos;m currently learning Next.js, TypeScript and full-stack
+            development.
+            I&apos;m seeking internships, entry-level or junior roles, and
+            freelance projects where I can learn and contribute.
           </p>
         </div>
         <EducationTimeline />

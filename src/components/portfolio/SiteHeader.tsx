@@ -224,18 +224,41 @@ export default function SiteHeader() {
             {item.label}
           </a>
         ))}
+        <a
+          className="mobile-nav-cv"
+          download="Mahabub-Hasan-CV.pdf"
+          href="/Mahabub-Hasan-CV.pdf"
+          onClick={() => setMenuOpen(false)}
+        >
+          <svg aria-hidden="true" viewBox="0 0 20 20">
+            <path d="M10 2v10m0 0 4-4m-4 4L6 8M3 15.5h14" />
+          </svg>
+          DOWNLOAD CV
+        </a>
       </nav>
 
-      <a
-        className="pill-button header-button"
-        href="#contact"
-        onClick={() => {
-          selectSection("contact");
-          setMenuOpen(false);
-        }}
-      >
-        LET&apos;S TALK <span aria-hidden="true">↗</span>
-      </a>
+      <div className="header-actions">
+        <a
+          className="pill-button outline-button header-cv-button"
+          download="Mahabub-Hasan-CV.pdf"
+          href="/Mahabub-Hasan-CV.pdf"
+        >
+          <svg aria-hidden="true" viewBox="0 0 20 20">
+            <path d="M10 2v10m0 0 4-4m-4 4L6 8M3 15.5h14" />
+          </svg>
+          DOWNLOAD CV
+        </a>
+        <a
+          className="pill-button header-button"
+          href="#contact"
+          onClick={() => {
+            selectSection("contact");
+            setMenuOpen(false);
+          }}
+        >
+          LET&apos;S TALK <span aria-hidden="true">↗</span>
+        </a>
+      </div>
 
       <button
         aria-controls="primary-navigation"

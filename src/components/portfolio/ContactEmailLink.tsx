@@ -27,9 +27,19 @@ export default function ContactEmailLink({ email }: ContactEmailLinkProps) {
       onClick={openGmail}
       rel="noopener noreferrer"
       target="_blank"
+      aria-label="Email"
+      title="Email"
     >
-      <span>EMAIL</span>
-      <span>{email}</span>
+      <span className="contact-label">
+        <span className="contact-icon" aria-hidden="true">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="m4.5 7 7.5 6 7.5-6" />
+          </svg>
+        </span>
+        <span>Email</span>
+      </span>
+      <span className="contact-email-value">{email}</span>
     </a>
   );
 }

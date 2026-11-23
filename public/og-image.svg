@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="cyan" cx="0" cy="0" r="1" gradientTransform="translate(250 520) scale(520 420)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08798d" stop-opacity=".72"/>
+      <stop offset=".55" stop-color="#075262" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#030505" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="yellow" cx="0" cy="0" r="1" gradientTransform="translate(960 120) scale(520 430)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c4a400" stop-opacity=".58"/>
+      <stop offset=".62" stop-color="#796100" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#030505" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#030505"/>
+  <rect width="1200" height="630" fill="url(#cyan)"/>
+  <rect width="1200" height="630" fill="url(#yellow)"/>
+  <rect x="70" y="70" width="1060" height="490" rx="24" fill="#070808" stroke="#252825"/>
+  <g transform="translate(140 178)" fill="none" stroke="#c3cacc" stroke-linecap="square" stroke-linejoin="miter" stroke-width="14">
+    <path d="M30 250V70l90 110 90-110v180m0-180v180m0-90h100m0-90v180"/>
+  </g>
+  <path d="M350 340h100" stroke="#20b9c5" stroke-linecap="square" stroke-width="14"/>
+  <path d="M450 310v30h-30" stroke="#c5ff00" stroke-width="8"/>
+  <text x="530" y="260" fill="#f1f1ef" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" letter-spacing="-4">MAHABUB HASAN</text>
+  <text x="534" y="326" fill="#c5ff00" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" letter-spacing="3">FULL STACK DEVELOPER</text>
+  <text x="534" y="372" fill="#a4a5a2" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="1">BANGLADESH</text>
+</svg>
