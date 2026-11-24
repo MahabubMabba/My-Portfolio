@@ -70,7 +70,7 @@ export const educationRecords: EducationRecord[] = [
     detailLabel: "DEPARTMENT",
     detail: "Computer Science and Technology",
     Year: 2028,
-    period: "2023–Present (Expected Graduation: 2028)",
+    period: "2023–Present",
   },
 ];
 
