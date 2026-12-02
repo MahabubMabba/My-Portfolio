@@ -82,27 +82,4 @@ export const projects: Project[] = [
     liveUrl: "https://6th-assignment-flax.vercel.app/",
     featured: true,
   },
-  {
-    id: "devstack",
-    title: "DevStack",
-    description:
-      "A React application for exploring web development technologies and building a personal technology stack.",
-    category: "academic-practice",
-    technologies: [
-      { id: "react", name: "React" },
-      { id: "typescript", name: "TypeScript" },
-      { id: "javascript", name: "JavaScript" },
-      { id: "tailwind", name: "Tailwind CSS" },
-      { id: "react-toastify", name: "React Toastify" },
-    ],
-    features: [
-      "Browse technologies by category, rating, and difficulty.",
-      "Add technologies to or remove them from a personal stack.",
-      "Receive interactive toast notifications.",
-    ],
-    image: "/project-previews/devstack.png",
-    githubUrl: "https://github.com/MahabubMabba/5th-Assignment",
-    liveUrl: "https://subtle-cajeta-6d13ae.netlify.app/",
-    featured: true,
-  },
 ];

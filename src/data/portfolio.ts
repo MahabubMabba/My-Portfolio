@@ -84,6 +84,7 @@ export const skills: Skill[] = [
   { id: "tailwind", name: "Tailwind CSS", category: "Frontend" },
   { id: "daisyui", name: "DaisyUI", category: "Frontend" },
   { id: "heroui", name: "HeroUI", category: "Frontend" },
+  { id: "shadcn", name: "ShadCN", category: "Frontend" },
   { id: "nodejs", name: "Node.js", category: "Backend"},
   {
     id: "express",
@@ -131,4 +132,10 @@ export const socialLinks: SocialLink[] = [
     username: "hasan_mabba",
     href: "https://www.instagram.com/hasan_mabba",
   },
+  {
+    id: "linkedin",
+    label: "Linkedin",
+    username: "Mahabub Hasan",
+    href: "https://www.linkedin.com/in/mahabub-hasan-mabba/"
+  }
 ];
