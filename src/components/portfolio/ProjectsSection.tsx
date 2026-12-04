@@ -140,6 +140,28 @@ function ProjectCard({ project }: { project: Project }) {
               GITHUB <span aria-hidden="true">↗</span>
             </a>
           ) : null}
+          {project.clientGithubUrl ? (
+            <a
+              className="project-link-secondary"
+              href={project.clientGithubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`${project.title} client repository`}
+            >
+              CLIENT REPOSITORY <span aria-hidden="true">↗</span>
+            </a>
+          ) : null}
+          {project.serverGithubUrl ? (
+            <a
+              className="project-link-secondary"
+              href={project.serverGithubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`${project.title} server repository`}
+            >
+              SERVER REPOSITORY <span aria-hidden="true">↗</span>
+            </a>
+          ) : null}
           {project.liveUrl ? (
             <a
               className="project-link-primary"
