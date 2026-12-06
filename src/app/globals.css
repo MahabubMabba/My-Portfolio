@@ -422,48 +422,32 @@ button:focus-visible {
 }
 
 .portrait-image {
-  --portrait-mask-ellipse: 92% 94%;
-  --portrait-mask-core: 58%;
-  --portrait-mask-soft: 72%;
-  --portrait-mask-fade: 88%;
-  --portrait-mask-x-start: 12%;
-  --portrait-mask-x-end: 88%;
-  --portrait-mask-y-start: 9%;
-  --portrait-mask-y-end: 88%;
-  --portrait-mask-radial: radial-gradient(
-    ellipse var(--portrait-mask-ellipse) at 50% 46%,
-    #000 var(--portrait-mask-core),
-    rgb(0 0 0 / 92%) var(--portrait-mask-soft),
-    rgb(0 0 0 / 48%) var(--portrait-mask-fade),
-    transparent 100%
-  );
   --portrait-mask-horizontal: linear-gradient(
     to right,
-    transparent,
-    #000 var(--portrait-mask-x-start),
-    #000 var(--portrait-mask-x-end),
-    transparent
+    transparent 0%,
+    transparent 4%,
+    #000 22%,
+    #000 78%,
+    transparent 96%,
+    transparent 100%
   );
   --portrait-mask-vertical: linear-gradient(
     to bottom,
-    transparent,
-    #000 var(--portrait-mask-y-start),
-    #000 var(--portrait-mask-y-end),
-    transparent
+    transparent 0%,
+    #000 12%,
+    #000 78%,
+    transparent 100%
   );
   object-fit: cover;
-  object-position: center 44%;
-  filter: saturate(0.96) contrast(1.02);
+  object-position: center 22%;
   -webkit-mask-image:
-    var(--portrait-mask-radial),
     var(--portrait-mask-horizontal),
     var(--portrait-mask-vertical);
-  -webkit-mask-composite: source-in, source-in;
+  -webkit-mask-composite: source-in;
   mask-image:
-    var(--portrait-mask-radial),
     var(--portrait-mask-horizontal),
     var(--portrait-mask-vertical);
-  mask-composite: intersect, intersect;
+  mask-composite: intersect;
 }
 
 .portrait-stage {
@@ -472,6 +456,14 @@ button:focus-visible {
   margin-inline: auto;
   overflow: clip;
   aspect-ratio: 4 / 5;
+  border: 1px solid rgb(255 255 255 / 7%);
+  border-radius: 28px;
+  background:
+    radial-gradient(ellipse at 50% 36%, rgb(8 46 52 / 36%), transparent 62%),
+    linear-gradient(155deg, #0b0f10, #080a0a 72%);
+  box-shadow:
+    0 22px 54px rgb(0 0 0 / 22%),
+    inset 0 1px 0 rgb(255 255 255 / 4%);
 }
 
 .portrait-caption {
@@ -2208,18 +2200,6 @@ html.motion-ready [data-reveal].portfolio-reveal.is-visible {
     max-width: none;
   }
 
-  .portrait-image {
-    --portrait-mask-ellipse: 96% 96%;
-    --portrait-mask-core: 62%;
-    --portrait-mask-soft: 76%;
-    --portrait-mask-fade: 90%;
-    --portrait-mask-x-start: 7%;
-    --portrait-mask-x-end: 93%;
-    --portrait-mask-y-start: 6%;
-    --portrait-mask-y-end: 90%;
-    object-position: center 43%;
-  }
-
   .portrait-caption {
     height: 24px;
     margin-top: 6px;
@@ -2490,13 +2470,6 @@ html.motion-ready [data-reveal].portfolio-reveal.is-visible {
 
   .hero-aside {
     width: min(76%, 220px);
-  }
-
-  .portrait-image {
-    --portrait-mask-ellipse: 98% 98%;
-    --portrait-mask-x-start: 6%;
-    --portrait-mask-x-end: 94%;
-    --portrait-mask-y-start: 5%;
   }
 
   .content-section {

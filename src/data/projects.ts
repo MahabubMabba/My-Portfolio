@@ -37,6 +37,37 @@ export const projectCategories: ProjectCategoryOption[] = [
 
 export const projects: Project[] = [
   {
+    id: "social-development-events",
+    title: "Social Development Events Platform",
+    description:
+      "A community platform for discovering, creating, managing, and joining social development events.",
+    category: "full-stack",
+    technologies: [
+      { id: "nextjs", name: "Next.js" },
+      { id: "javascript", name: "JavaScript" },
+      { id: "react", name: "React" },
+      { id: "tailwind", name: "Tailwind CSS" },
+      { id: "better-auth", name: "Better Auth" },
+      { id: "react-toastify", name: "React Toastify" },
+      { id: "nodejs", name: "Node.js" },
+      { id: "express", name: "Express.js" },
+      { id: "mongodb", name: "MongoDB" },
+      { id: "jsonwebtoken", name: "JSON Web Token" },
+      { id: "vercel", name: "Vercel" },
+    ],
+    features: [
+      "Register or sign in with email and Google.",
+      "Create, browse, edit, and delete social development events.",
+      "Join events and manage joined events.",
+    ],
+    image: "/project-previews/social-development-events-preview.png",
+    clientGithubUrl:
+      "https://github.com/MahabubMabba/social-development-events-client",
+    serverGithubUrl:
+      "https://github.com/MahabubMabba/social-development-events-server",
+    liveUrl: "https://social-development-events-client-steel.vercel.app/",
+  },
+  {
     id: "bazar-dor",
     title: "Bazar Dor",
     description:
@@ -83,36 +114,5 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/MahabubMabba/6th-Assignment",
     liveUrl: "https://6th-assignment-flax.vercel.app/",
     featured: true,
-  },
-  {
-    id: "social-development-events",
-    title: "Social Development Events Platform",
-    description:
-      "A community platform for discovering, creating, managing, and joining social development events.",
-    category: "full-stack",
-    technologies: [
-      { id: "nextjs", name: "Next.js" },
-      { id: "javascript", name: "JavaScript" },
-      { id: "react", name: "React" },
-      { id: "tailwind", name: "Tailwind CSS" },
-      { id: "better-auth", name: "Better Auth" },
-      { id: "react-toastify", name: "React Toastify" },
-      { id: "nodejs", name: "Node.js" },
-      { id: "express", name: "Express.js" },
-      { id: "mongodb", name: "MongoDB" },
-      { id: "jsonwebtoken", name: "JSON Web Token" },
-      { id: "vercel", name: "Vercel" },
-    ],
-    features: [
-      "Register or sign in with email and Google.",
-      "Create, browse, edit, and delete social development events.",
-      "Join events and manage joined events.",
-    ],
-    image: "/project-previews/social-development-events-preview.png",
-    clientGithubUrl:
-      "https://github.com/MahabubMabba/social-development-events-client",
-    serverGithubUrl:
-      "https://github.com/MahabubMabba/social-development-events-server",
-    liveUrl: "https://social-development-events-client-steel.vercel.app/",
   },
 ];

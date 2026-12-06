@@ -27,7 +27,7 @@ export default function Hero() {
             fill
             priority
             sizes="(max-width: 380px) 220px, (max-width: 620px) 240px, (max-width: 760px) 320px, (max-width: 900px) 34vw, (max-width: 1250px) 34vw, 460px"
-            src="/image/mahabub-hero.webp"
+            src="/image/mahabub-profile.webp"
           />
         </div>
         <div className="portrait-caption">
