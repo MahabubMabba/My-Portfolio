@@ -37,10 +37,10 @@ export const projectCategories: ProjectCategoryOption[] = [
 
 export const projects: Project[] = [
   {
-    id: "social-development-events",
-    title: "Social Development Events Platform",
+    id: "bechedaw",
+    title: "Bechedaw",
     description:
-      "A community platform for discovering, creating, managing, and joining social development events.",
+      "A community marketplace for buying and selling pre-owned goods with verified sellers, secure payments, and an AI shopping assistant.",
     category: "full-stack",
     technologies: [
       { id: "nextjs", name: "Next.js" },
@@ -48,28 +48,58 @@ export const projects: Project[] = [
       { id: "react", name: "React" },
       { id: "tailwind", name: "Tailwind CSS" },
       { id: "better-auth", name: "Better Auth" },
-      { id: "react-toastify", name: "React Toastify" },
+      { id: "mongodb", name: "MongoDB" },
       { id: "nodejs", name: "Node.js" },
       { id: "express", name: "Express.js" },
-      { id: "mongodb", name: "MongoDB" },
-      { id: "jsonwebtoken", name: "JSON Web Token" },
+      { id: "stripe", name: "Stripe" },
+      { id: "gemini", name: "Google Gemini" },
       { id: "vercel", name: "Vercel" },
     ],
     features: [
-      "Register or sign in with email and Google.",
-      "Create, browse, edit, and delete social development events.",
-      "Join events and manage joined events.",
+      "Browse verified pre-owned listings and search, filter, and save favourites.",
+      "Create buyer or seller accounts with seller applications reviewed by admins.",
+      "Complete Stripe test-mode payments and manage orders, reviews, and notifications.",
     ],
-    image: "/project-previews/social-development-events-preview.png",
+    image: "/project-previews/bechedaw-preview.png",
     clientGithubUrl:
-      "https://github.com/MahabubMabba/social-development-events-client",
+      "https://github.com/MahabubMabba/bechedaw-client",
     serverGithubUrl:
-      "https://github.com/MahabubMabba/social-development-events-server",
-    liveUrl: "https://social-development-events-client-steel.vercel.app/",
+      "https://github.com/MahabubMabba/bechedaw-server",
+    liveUrl: "https://bechedaw-client-dusky.vercel.app/",
   },
   {
-    id: "PizzaHub",
-    title: "Pizza ",
+    id: "pizzahub",
+    title: "Pizzahub",
+    description:
+      "A full-stack pizza ordering platform for customers, vendors, and administrators with product approval and premium membership.",
+    category: "full-stack",
+    technologies: [
+      { id: "nextjs", name: "Next.js" },
+      { id: "javascript", name: "JavaScript" },
+      { id: "react", name: "React" },
+      { id: "tailwind", name: "Tailwind CSS" },
+      { id: "better-auth", name: "Better Auth" },
+      { id: "nodejs", name: "Node.js" },
+      { id: "express", name: "Express.js" },
+      { id: "mongodb", name: "MongoDB" },
+      { id: "stripe", name: "Stripe" },
+      { id: "vercel", name: "Vercel" },
+    ],
+    features: [
+      "Browse approved pizzas, view details, place orders, and track order status.",
+      "Manage vendor pizza products, incoming orders, and premium membership.",
+      "Let administrators approve products and monitor users, orders, and payments.",
+    ],
+    image: "/project-previews/pizzahub-preview.png",
+    clientGithubUrl:
+      "https://github.com/MahabubMabba/pizzahub-client",
+    serverGithubUrl:
+      "https://github.com/MahabubMabba/pizzahub-server",
+    liveUrl: "https://pizzahub-client-mauve.vercel.app/",
+  },
+  {
+    id: "social-development-events",
+    title: "Social Development Events Platform",
     description:
       "A community platform for discovering, creating, managing, and joining social development events.",
     category: "full-stack",
